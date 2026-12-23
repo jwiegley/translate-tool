@@ -93,7 +93,7 @@ Critical rules for the draft:
 
 Have specialist reviewers examine your draft from multiple angles:
 
-1. **Start all six reviewers as sub-agents**, concurrently where your client allows it. Each receives: the original source text, your draft translation, the terminology brief, and their specific mandate. Where the client has no sub-agents, apply each reviewer's mandate yourself, one lens at a time:
+1. **Start all six reviewers as sub-agents**, concurrently where your client allows it. Each receives: the original source text, your draft translation, the terminology brief, and their specific mandate. Where the client has no sub-agents, apply each reviewer's mandate yourself, one lens at a time, except `back-translator`: a translator who has read the source cannot make an independent back-translation, so say in the delivery that none was made:
 
    **Reviewer 1: `diction-grammar`**
    ```
