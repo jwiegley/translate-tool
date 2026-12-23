@@ -91,14 +91,9 @@ Critical rules for the draft:
 
 ### Phase 3: Team Review (Round 1)
 
-Create a translation review team and spawn specialist reviewers to examine your draft from multiple angles:
+Have specialist reviewers examine your draft from multiple angles:
 
-1. **Create the team:**
-   ```
-   TeamCreate with team_name: "translate-en-review"
-   ```
-
-2. **Spawn all six reviewers in parallel** using the Agent tool. Each receives: the original source text, your draft translation, the terminology brief, and their specific mandate. Launch all six simultaneously in a single message with six Agent tool calls:
+1. **Start all six reviewers as sub-agents**, concurrently where your client allows it. Each receives: the original source text, your draft translation, the terminology brief, and their specific mandate. Where the client has no sub-agents, apply each reviewer's mandate yourself, one lens at a time:
 
    **Reviewer 1: `diction-grammar`**
    ```
@@ -297,7 +292,7 @@ Create a translation review team and spawn specialist reviewers to examine your 
    - Identify passages that are technically correct but spiritually inert
    ```
 
-3. **Wait for all six reviewers to respond.** Their results will be delivered automatically.
+2. **Wait for all six reviewers to return their reviews.**
 
 ### Phase 4: First Synthesis
 
@@ -337,7 +332,6 @@ Run Phase 3 again on the revised translation. This gives reviewers a chance to:
 2. Present the translation to the user.
 3. Briefly summarize the key improvements made during review (2-3 sentences).
 4. If any reviewer flagged critical issues that were not incorporated, briefly explain why.
-5. **Shut down the team** by using TeamDelete with team_name "translate-en-review".
 
 ## Edge Cases
 
